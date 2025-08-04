@@ -1,31 +1,16 @@
-<!-- "PyTorch-based implementation of a custom image dataset loader, replicating the behavior of torchvision.datasets.ImageFolder. It is designed to help understand how datasets and dataloaders work in PyTorch by manually implementing key steps such as:
+### ✅ `ImageFolderCustom`
+A custom PyTorch `Dataset` class that mimics `torchvision.datasets.ImageFolder`, allowing you to:
+- Load datasets organized by folders
+- Automatically map class names to indices
+- Apply transforms using `torchvision.transforms`
 
-Reading image paths from class-based folder structures
+### ✅ `find_classes()`
+A helper function to:
+- Automatically detect class folders
+- Return both a list of class names and a dictionary of `{class_name: index}`
 
-Automatically mapping class names to numerical labels
-
-Returning image–label pairs in a format compatible with PyTorch models
-
-Supporting transformations (e.g., resizing, normalization, data augmentation)
-
-🎯 Purpose
-This project is ideal for learners who want to:
-
-Understand how PyTorch datasets and dataloaders function internally
-
-Customize their own data loading pipeline
-
-Experiment with image classification tasks using real data
-
-🛠️ Technologies Used
-Python
-
-PyTorch
-
-Torchvision (for comparison)
-
-PIL (for image loading)
-
-pathlib (for file paths)
-
-Custom classes & transforms" -->
+### ✅ `display_random_images()`
+A visualization utility that:
+- Displays random images from a dataset
+- Optionally shows the class label and image shape
+- Useful for inspecting samples during training/testing
